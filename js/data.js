@@ -17,7 +17,7 @@ const SITE_DATA = {
       btnLink: 'https://modrinth.com/mod/nanbin-create-mod',
       btn2Text: 'hero.s1.btn2',
       btn2Link: 'https://github.com/LIEH-SAD/Nanbin-Create-Mod',
-      image: 'https://free.picui.cn/free/2026/07/08/6a4d9fae0cf19.png'
+      image: 'https://chn.picui.cn/13471/2026/11/29/6b0be66bd5f95.png'
     },
     {
       badge: 'hero.s2.badge',
@@ -27,7 +27,7 @@ const SITE_DATA = {
       btnLink: 'https://modrinth.com/mod/verdant-harvest',
       btn2Text: 'hero.s2.btn2',
       btn2Link: 'https://github.com/LIEH-SAD/Verdant-Harvest',
-      image: 'https://free.picui.cn/free/2026/07/05/6a49c6ea50476.png'
+      image: 'https://chn.picui.cn/13471/2026/11/29/6b0bde5209d5c.png'
     },
     {
       badge: 'hero.s3.badge',
